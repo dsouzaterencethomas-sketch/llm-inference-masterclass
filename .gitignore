@@ -1,21 +1,43 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+*.egg
 *.egg-info/
+.installed.cfg
+.Python
 
 # Virtual environments
 .venv/
 venv/
 env/
+ENV/
+conda-meta/
+
+# Packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+wheels/
+*.manifest
+*.spec
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.envrc
+.pypirc
 
 # Jupyter
 .ipynb_checkpoints/
+profile_default/
+ipython_config.py
 
-# Environment variables
-.env
-.env.*
-
-# Model files
+# Model weights and checkpoints
 models/
 checkpoints/
 *.safetensors
@@ -27,14 +49,39 @@ checkpoints/
 # Datasets
 datasets/
 
-# Logs and caches
-*.log
+# Experiment outputs and logs
 logs/
+*.log
 .cache/
+results/raw/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Python tooling
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+dmypy.json
 
 # IDE
 .vscode/
 .idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# Documentation builds
+docs/_build/
+site/
 
 # OS
 .DS_Store
