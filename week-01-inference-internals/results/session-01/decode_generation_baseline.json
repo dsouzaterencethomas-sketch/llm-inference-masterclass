@@ -1,0 +1,22 @@
+{
+    "timestamp": "2026-12-15T15:54:09.798511+00:00",
+    "experiment": "03_decode_generation",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "dtype": "torch.float16",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "prompt": "Explain how a large language model processes a prompt and generates the next token.",
+    "prompt_tokens": 16,
+    "max_new_tokens": 20,
+    "warmup_runs": 3,
+    "benchmark_runs": 10,
+    "average_generation_latency_ms": 615.63,
+    "median_generation_latency_ms": 607.14,
+    "average_generated_tokens": 20,
+    "generation_tokens_per_second": 32.49,
+    "average_time_per_generated_token_ms": 30.782,
+    "actual_generated_tokens_last_run": 20,
+    "gpu_allocated_mib": 947.46,
+    "gpu_reserved_mib": 990.0,
+    "gpu_peak_allocated_mib": 979.47,
+    "gpu_peak_reserved_mib": 990.0
+}
