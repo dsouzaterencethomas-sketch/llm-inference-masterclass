@@ -1,0 +1,17 @@
+{
+    "timestamp": "2026-12-15T03:29:30.114973+00:00",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "dtype": "torch.float16",
+    "pytorch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "parameters": 494032768,
+    "parameter_memory_mib": 942.29,
+    "download_cache_resolution_seconds": 183.257,
+    "model_loading_seconds": 19.43,
+    "gpu_baseline_allocated_mib": 0.0,
+    "gpu_allocated_mib": 942.32,
+    "gpu_reserved_mib": 956.0,
+    "gpu_peak_allocated_mib": 942.32,
+    "gpu_peak_reserved_mib": 956.0
+}
