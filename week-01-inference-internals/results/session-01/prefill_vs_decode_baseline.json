@@ -1,0 +1,215 @@
+{
+    "experiment": "05_prefill_vs_decode",
+    "timestamp": "2026-12-16T15:08:13.592856+00:00",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "dtype": "torch.float16",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "pytorch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "warmup_runs": 3,
+    "benchmark_runs": 10,
+    "max_new_tokens": 20,
+    "prompt_lengths": [
+        16,
+        64,
+        128,
+        256
+    ],
+    "model_configuration": {
+        "hidden_size": 896,
+        "layers": 24,
+        "attention_heads": 14,
+        "kv_heads": 2,
+        "head_dimension": 64
+    },
+    "results": {
+        "16": {
+            "prompt_tokens": 16,
+            "generated_tokens": 20,
+            "decode_steps": 19,
+            "prefill_latency_ms": {
+                "average": 52.63008530018851,
+                "median": 51.429805000225315,
+                "minimum": 44.02558800211409,
+                "maximum": 70.50412199896527
+            },
+            "prefill_throughput_tokens_per_second": 304.008627550955,
+            "decode_tpot_ms": {
+                "average": 49.631522337068944,
+                "median": 47.33315400153515,
+                "minimum": 34.43055900061154,
+                "maximum": 85.01615099885385
+            },
+            "decode_throughput_tokens_per_second": 20.148485335762448,
+            "average_decode_latency_by_position_ms": [
+                52.24615549996088,
+                47.73663470041356,
+                50.52902180068486,
+                45.51663799902599,
+                48.406381801032694,
+                55.3702292003436,
+                49.08303650008747,
+                53.90864220025833,
+                55.20816130119783,
+                53.17193289993156,
+                52.588024800570565,
+                57.4576810002327,
+                45.85274179953558,
+                47.27818510036741,
+                42.560459300875664,
+                47.74658809947141,
+                43.77713920039241,
+                45.403282199185924,
+                49.15798900074151
+            ],
+            "theoretical_kv_cache": {
+                "bytes": 196608,
+                "kib": 192.0,
+                "mib": 0.1875
+            }
+        },
+        "64": {
+            "prompt_tokens": 64,
+            "generated_tokens": 20,
+            "decode_steps": 19,
+            "prefill_latency_ms": {
+                "average": 53.802500299570966,
+                "median": 49.654442500468576,
+                "minimum": 43.883972997718956,
+                "maximum": 75.44484699974419
+            },
+            "prefill_throughput_tokens_per_second": 1189.5357956163675,
+            "decode_tpot_ms": {
+                "average": 47.70487445775392,
+                "median": 46.17682499883813,
+                "minimum": 32.40055400237907,
+                "maximum": 76.53082600154448
+            },
+            "decode_throughput_tokens_per_second": 20.96221846020309,
+            "average_decode_latency_by_position_ms": [
+                48.34213709946198,
+                48.28316969978914,
+                44.90649199979089,
+                46.79511230024218,
+                43.79676790013036,
+                46.6372410999611,
+                48.2597601992893,
+                49.974284100244404,
+                46.17022249913134,
+                48.014343699469464,
+                40.40561080000771,
+                46.47247559987591,
+                46.14086709989351,
+                48.71813779936929,
+                48.61474940007611,
+                47.74075190034637,
+                50.640282999302144,
+                49.70193460067094,
+                56.778273900272325
+            ],
+            "theoretical_kv_cache": {
+                "bytes": 786432,
+                "kib": 768.0,
+                "mib": 0.75
+            }
+        },
+        "128": {
+            "prompt_tokens": 128,
+            "generated_tokens": 20,
+            "decode_steps": 19,
+            "prefill_latency_ms": {
+                "average": 54.13429480031482,
+                "median": 52.81313649902586,
+                "minimum": 41.43954599931021,
+                "maximum": 73.456147001707
+            },
+            "prefill_throughput_tokens_per_second": 2364.4900237853585,
+            "decode_tpot_ms": {
+                "average": 48.51426053162294,
+                "median": 48.21581099895411,
+                "minimum": 33.36294399923645,
+                "maximum": 84.85859600114054
+            },
+            "decode_throughput_tokens_per_second": 20.612495976274282,
+            "average_decode_latency_by_position_ms": [
+                43.91225549952651,
+                47.31610590060882,
+                47.63253269993584,
+                52.076355000099284,
+                51.20944609952858,
+                47.108295900034136,
+                51.2651768996875,
+                50.67342530055612,
+                46.50882430032652,
+                50.76922620064579,
+                47.49315990047762,
+                45.957177999662235,
+                49.51929260023462,
+                50.653066000086255,
+                49.70760270043684,
+                46.68764899979578,
+                46.73754169962194,
+                46.88806039921474,
+                49.65575600035663
+            ],
+            "theoretical_kv_cache": {
+                "bytes": 1572864,
+                "kib": 1536.0,
+                "mib": 1.5
+            }
+        },
+        "256": {
+            "prompt_tokens": 256,
+            "generated_tokens": 20,
+            "decode_steps": 19,
+            "prefill_latency_ms": {
+                "average": 54.234835600072984,
+                "median": 53.60876200029452,
+                "minimum": 42.23564900166821,
+                "maximum": 68.49499799864134
+            },
+            "prefill_throughput_tokens_per_second": 4720.213441555182,
+            "decode_tpot_ms": {
+                "average": 48.34168655778692,
+                "median": 47.1060364980076,
+                "minimum": 33.282955999311525,
+                "maximum": 78.81444200029364
+            },
+            "decode_throughput_tokens_per_second": 20.686080093722325,
+            "average_decode_latency_by_position_ms": [
+                46.922156500659185,
+                46.406453199961106,
+                45.27073179924628,
+                53.17694040022616,
+                48.62469929976214,
+                53.32298399989668,
+                46.9577317006042,
+                47.10644439946918,
+                49.39477600019018,
+                48.59768259993871,
+                48.6230701997556,
+                47.40726789968903,
+                49.30015739992086,
+                45.229260299311136,
+                44.29964469927654,
+                48.93111030032742,
+                54.31386570016912,
+                49.23204219958279,
+                45.375025999965146
+            ],
+            "theoretical_kv_cache": {
+                "bytes": 3145728,
+                "kib": 3072.0,
+                "mib": 3.0
+            }
+        }
+    },
+    "measurement_notes": [
+        "Tokenization and model loading are excluded from timings.",
+        "Prefill latency includes the first-token selection.",
+        "Decode latency measures each incremental forward pass and greedy token selection.",
+        "CUDA synchronization is used around measured operations.",
+        "Decode measurements include Python dispatch and synchronization overhead.",
+        "KV cache sizes are theoretical estimates."
+    ]
+}
