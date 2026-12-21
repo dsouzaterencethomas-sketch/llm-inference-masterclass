@@ -1,0 +1,60 @@
+{
+    "experiment": "06_gpu_profiling",
+    "timestamp": "2026-12-21T07:10:15.716191+00:00",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "dtype": "torch.float16",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "pytorch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "prompt_tokens": 128,
+    "decode_profile_steps": 5,
+    "warmup_runs": 3,
+    "profiling_configuration": {
+        "activities": [
+            "CPU",
+            "CUDA"
+        ],
+        "record_shapes": true,
+        "profile_memory": true,
+        "with_stack": false
+    },
+    "results": {
+        "prefill": {
+            "trace": "/tmp/llm-inference-profiler-traces/prefill_trace.json",
+            "prompt_tokens": 128,
+            "memory_before": {
+                "allocated_mib": 942.3251953125,
+                "reserved_mib": 1030.0,
+                "peak_allocated_mib": 942.3251953125,
+                "peak_reserved_mib": 1030.0
+            },
+            "memory_after": {
+                "allocated_mib": 981.82568359375,
+                "reserved_mib": 1030.0,
+                "peak_allocated_mib": 1014.0439453125,
+                "peak_reserved_mib": 1030.0
+            },
+            "cpu_operator_table": "/tmp/llm-inference-profiler-traces/prefill_cpu_operators.txt",
+            "cuda_operator_table": "/tmp/llm-inference-profiler-traces/prefill_cuda_operators.txt"
+        },
+        "decode": {
+            "trace": "/tmp/llm-inference-profiler-traces/decode_trace.json",
+            "decode_steps": 5,
+            "memory_before": {
+                "allocated_mib": 945.6396484375,
+                "reserved_mib": 1032.0,
+                "peak_allocated_mib": 945.6396484375,
+                "peak_reserved_mib": 1032.0
+            },
+            "memory_after": {
+                "allocated_mib": 944.1865234375,
+                "reserved_mib": 1032.0,
+                "peak_allocated_mib": 977.955078125,
+                "peak_reserved_mib": 1032.0
+            },
+            "cpu_operator_table": "/tmp/llm-inference-profiler-traces/decode_cpu_operators.txt",
+            "cuda_operator_table": "/tmp/llm-inference-profiler-traces/decode_cuda_operators.txt"
+        }
+    },
+    "trace_directory": "/tmp/llm-inference-profiler-traces"
+}
